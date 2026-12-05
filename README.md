@@ -18,7 +18,7 @@ Visit `http://localhost:8000`. No build step, package manager, API key, or admin
 - Use `WELCOME10`, `ROYAL150`, or `GOODNESS5` on an eligible basket.
 - Complete the demo checkout using UPI, card, or cash on delivery. Checkout validates the delivery information, adjusts product stock, creates a trackable order, and records the customer.
 - Use the account icon to view order history; use an order's tracking link to see its progress.
-- Open the admin dashboard using **The journal â†—** in the top navigation, or visit `/#admin`. Manage products, inventory, order status, customer records, coupons, sales analytics, and CSV exports.
+- Open the admin dashboard using **The journal ↗** in the top navigation, or visit `/#admin`. Manage products, inventory, order status, customer records, coupons, sales analytics, and CSV exports.
 - App data is held in the current browser's local storage. Each browser profile has its own demo data. Clear local storage to reset the demo to its original sample data.
 
 ## Deploy
@@ -26,7 +26,7 @@ Visit `http://localhost:8000`. No build step, package manager, API key, or admin
 ### GitHub Pages
 
 1. Push these files to the repository's `main` branch.
-2. On GitHub, open **Settings â†’ Pages**.
+2. On GitHub, open **Settings → Pages**.
 3. Select **Deploy from a branch**, choose `main` and `/(root)`, then save.
 4. Open the Pages URL shown in the settings. The project is static and needs no build command or environment variables.
 
@@ -41,4 +41,3 @@ This repository starts as an empty, static GitHub repository, so this app is a f
 ## External assets
 
 Product and editorial photos load from Unsplash; Google Fonts provides DM Sans and Playfair Display. A live deployment therefore needs internet access for the hosted images and fonts. Product photo fallbacks use the image `alt` text if a hosted image is unavailable.
-
